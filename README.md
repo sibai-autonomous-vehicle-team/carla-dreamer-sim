@@ -1,5 +1,5 @@
 # CARLA dataset collection on Linux
-#By Raneem Mousa, Ahmad Hamzeh and Martin Hristov.
+# By Raneem Mousa, Ahmad Hamzeh and Martin Hristov.
 
 Verified on November 7, 2026 with Ubuntu 24.04.5, an RTX 4070 (12 GB), NVIDIA
 driver 595.99.02, Python 3.10.22, and CARLA server/client 0.9.15. This uses the
